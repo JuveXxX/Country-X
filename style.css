@@ -1,0 +1,20 @@
+
+
+.letter-box {
+    transition: all 0.3s ease;
+}
+
+.revealed {
+    transform: scale(1.1);
+}
+
+.country-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flag-icon {
+  width: 20px;
+  height: 15px;
+}

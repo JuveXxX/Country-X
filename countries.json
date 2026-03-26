@@ -1,0 +1,977 @@
+[
+  {
+    "name": "Afghanistan",
+    "flag": "🇦🇫",
+    "hint": "Pays montagneux d'Asie centrale"
+  },
+  {
+    "name": "Afrique du Sud",
+    "flag": "🇿🇦",
+    "hint": "Nation arc-en-ciel avec des safaris"
+  },
+  {
+    "name": "Albanie",
+    "flag": "🇦🇱",
+    "hint": "Pays des aigles des Balkans"
+  },
+  {
+    "name": "Algérie",
+    "flag": "🇩🇿",
+    "hint": "Le plus grand pays d'Afrique"
+  },
+  {
+    "name": "Allemagne",
+    "flag": "🇩🇪",
+    "hint": "Pays des châteaux et de la bière"
+  },
+  {
+    "name": "Andorre",
+    "flag": "🇦🇩",
+    "hint": "Petite principauté des Pyrénées"
+  },
+  {
+    "name": "Angola",
+    "flag": "🇦🇴",
+    "hint": "Pays riche en pétrole en Afrique"
+  },
+  {
+    "name": "Antigua-et-Barbuda",
+    "flag": "🇦🇬",
+    "hint": "État des Caraïbes avec 365 plages"
+  },
+  {
+    "name": "Arabie saoudite",
+    "flag": "🇸🇦",
+    "hint": "Terre des lieux saints islamiques"
+  },
+  {
+    "name": "Argentine",
+    "flag": "🇦🇷",
+    "hint": "Pays du tango et du bœuf"
+  },
+  {
+    "name": "Arménie",
+    "flag": "🇦🇲",
+    "hint": "Premier pays chrétien au monde"
+  },
+  {
+    "name": "Australie",
+    "flag": "🇦🇺",
+    "hint": "Terre des kangourous et des koalas"
+  },
+  {
+    "name": "Autriche",
+    "flag": "🇦🇹",
+    "hint": "Pays des Alpes et de Mozart"
+  },
+  {
+    "name": "Azerbaïdjan",
+    "flag": "🇦🇿",
+    "hint": "Pays du feu sur la Caspienne"
+  },
+  {
+    "name": "Bahamas",
+    "flag": "🇧🇸",
+    "hint": "Archipel paradisiaque des Caraïbes"
+  },
+  {
+    "name": "Bahreïn",
+    "flag": "🇧🇭",
+    "hint": "Petit royaume du Golfe persique"
+  },
+  {
+    "name": "Bangladesh",
+    "flag": "🇧🇩",
+    "hint": "Pays des fleuves et du textile"
+  },
+  {
+    "name": "Barbade",
+    "flag": "🇧🇧",
+    "hint": "Île des Caraïbes patrie de Rihanna"
+  },
+  {
+    "name": "Belgique",
+    "flag": "🇧🇪",
+    "hint": "Pays des frites et de l'UE"
+  },
+  {
+    "name": "Belize",
+    "flag": "🇧🇿",
+    "hint": "Seul pays anglophone d'Amérique centrale"
+  },
+  {
+    "name": "Bénin",
+    "flag": "🇧🇯",
+    "hint": "Berceau du vaudou"
+  },
+  {
+    "name": "Bhoutan",
+    "flag": "🇧🇹",
+    "hint": "Royaume du bonheur national brut"
+  },
+  {
+    "name": "Biélorussie",
+    "flag": "🇧🇾",
+    "hint": "Dernière dictature d'Europe"
+  },
+  {
+    "name": "Birmanie",
+    "flag": "🇲🇲",
+    "hint": "Pays aux mille pagodes"
+  },
+  {
+    "name": "Bolivie",
+    "flag": "🇧🇴",
+    "hint": "Pays andin sans accès à la mer"
+  },
+  {
+    "name": "Bosnie-Herzégovine",
+    "flag": "🇧🇦",
+    "hint": "Pays aux trois présidents"
+  },
+  {
+    "name": "Botswana",
+    "flag": "🇧🇼",
+    "hint": "Pays stable d'Afrique riche en diamants"
+  },
+  {
+    "name": "Brésil",
+    "flag": "🇧🇷",
+    "hint": "Pays du carnaval et de l'Amazonie"
+  },
+  {
+    "name": "Brunei",
+    "flag": "🇧🇳",
+    "hint": "Petit sultanat riche en pétrole"
+  },
+  {
+    "name": "Bulgarie",
+    "flag": "🇧🇬",
+    "hint": "Pays du yaourt et de la rose"
+  },
+  {
+    "name": "Burkina Faso",
+    "flag": "🇧🇫",
+    "hint": "Pays des hommes intègres"
+  },
+  {
+    "name": "Burundi",
+    "flag": "🇧🇮",
+    "hint": "Petit pays des Grands Lacs africains"
+  },
+  {
+    "name": "Cambodge",
+    "flag": "🇰🇭",
+    "hint": "Terre des temples d'Angkor"
+  },
+  {
+    "name": "Cameroun",
+    "flag": "🇨🇲",
+    "hint": "Afrique en miniature"
+  },
+  {
+    "name": "Canada",
+    "flag": "🇨🇦",
+    "hint": "Pays de la feuille d'érable"
+  },
+  {
+    "name": "Cap-Vert",
+    "flag": "🇨🇻",
+    "hint": "Archipel africain dans l'Atlantique"
+  },
+  {
+    "name": "République centrafricaine",
+    "flag": "🇨🇫",
+    "hint": "Pays au cœur de l'Afrique"
+  },
+  {
+    "name": "Chili",
+    "flag": "🇨🇱",
+    "hint": "Long ruban entre Andes et Pacifique"
+  },
+  {
+    "name": "Chine",
+    "flag": "🇨🇳",
+    "hint": "Royaume du milieu et du panda"
+  },
+  {
+    "name": "Chypre",
+    "flag": "🇨🇾",
+    "hint": "Île divisée entre grecs et turcs"
+  },
+  {
+    "name": "Colombie",
+    "flag": "🇨🇴",
+    "hint": "Pays du café et de Shakira"
+  },
+  {
+    "name": "Comores",
+    "flag": "🇰🇲",
+    "hint": "Archipel volcanique de l'océan Indien"
+  },
+  {
+    "name": "Congo-Brazzaville",
+    "flag": "🇨🇬",
+    "hint": "Pays de la forêt équatoriale"
+  },
+  {
+    "name": "Congo-Kinshasa",
+    "flag": "🇨🇩",
+    "hint": "Géant africain au fleuve Congo"
+  },
+  {
+    "name": "Corée du Nord",
+    "flag": "🇰🇵",
+    "hint": "Royaume ermite communiste"
+  },
+  {
+    "name": "Corée du Sud",
+    "flag": "🇰🇷",
+    "hint": "Pays de la K-pop et de la technologie"
+  },
+  {
+    "name": "Costa Rica",
+    "flag": "🇨🇷",
+    "hint": "Pionnier de l'écotourisme"
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "flag": "🇨🇮",
+    "hint": "Pays du cacao et de l'éléphant"
+  },
+  {
+    "name": "Croatie",
+    "flag": "🇭🇷",
+    "hint": "Pays aux mille îles de la Dalmatie"
+  },
+  {
+    "name": "Cuba",
+    "flag": "🇨🇺",
+    "hint": "Île des cigares et de la révolution"
+  },
+  {
+    "name": "Danemark",
+    "flag": "🇩🇰",
+    "hint": "Pays du bonheur et des LEGO"
+  },
+  {
+    "name": "Djibouti",
+    "flag": "🇩🇯",
+    "hint": "Petit État stratégique de la Corne de l'Afrique"
+  },
+  {
+    "name": "Dominique",
+    "flag": "🇩🇲",
+    "hint": "Île nature des Caraïbes"
+  },
+  {
+    "name": "Égypte",
+    "flag": "🇪🇬",
+    "hint": "Terre des pharaons et du Nil"
+  },
+  {
+    "name": "Émirats arabes unis",
+    "flag": "🇦🇪",
+    "hint": "Fédération des gratte-ciels du désert"
+  },
+  {
+    "name": "Équateur",
+    "flag": "🇪🇨",
+    "hint": "Pays sur la ligne de l'équateur"
+  },
+  {
+    "name": "Érythrée",
+    "flag": "🇪🇷",
+    "hint": "Pays de la Corne de l'Afrique"
+  },
+  {
+    "name": "Espagne",
+    "flag": "🇪🇸",
+    "hint": "Terre des tapas et du flamenco"
+  },
+  {
+    "name": "Estonie",
+    "flag": "🇪🇪",
+    "hint": "Pays balte numérique"
+  },
+  {
+    "name": "Eswatini",
+    "flag": "🇸🇿",
+    "hint": "Petit royaume d'Afrique australe"
+  },
+  {
+    "name": "États-Unis",
+    "flag": "🇺🇸",
+    "hint": "Pays de l'Oncle Sam et de Hollywood"
+  },
+  {
+    "name": "Éthiopie",
+    "flag": "🇪🇹",
+    "hint": "Seul pays africain jamais colonisé"
+  },
+  {
+    "name": "Fidji",
+    "flag": "🇫🇯",
+    "hint": "Archipel paradisiaque du Pacifique"
+  },
+  {
+    "name": "Finlande",
+    "flag": "🇫🇮",
+    "hint": "Terre des lacs et du Père Noël"
+  },
+  {
+    "name": "France",
+    "flag": "🇫🇷",
+    "hint": "Pays de la Tour Eiffel et du fromage"
+  },
+  {
+    "name": "Gabon",
+    "flag": "🇬🇦",
+    "hint": "Pays forestier d'Afrique équatoriale"
+  },
+  {
+    "name": "Gambie",
+    "flag": "🇬🇲",
+    "hint": "Petit pays enclavé dans le Sénégal"
+  },
+  {
+    "name": "Géorgie",
+    "flag": "🇬🇪",
+    "hint": "Pays du Caucase et du vin"
+  },
+  {
+    "name": "Ghana",
+    "flag": "🇬🇭",
+    "hint": "Pionnier de l'indépendance africaine"
+  },
+  {
+    "name": "Grèce",
+    "flag": "🇬🇷",
+    "hint": "Berçeau de la démocratie et des dieux olympiens"
+  },
+  {
+    "name": "Grenade",
+    "flag": "🇬🇩",
+    "hint": "Île des épices des Caraïbes"
+  },
+  {
+    "name": "Guatemala",
+    "flag": "🇬🇹",
+    "hint": "Pays des Mayas et du café"
+  },
+  {
+    "name": "Guinée",
+    "flag": "🇬🇳",
+    "hint": "Pays riche en bauxite"
+  },
+  {
+    "name": "Guinée équatoriale",
+    "flag": "🇬🇶",
+    "hint": "Seul pays hispanophone d'Afrique"
+  },
+  {
+    "name": "Guinée-Bissau",
+    "flag": "🇬🇼",
+    "hint": "Petit pays lusophone d'Afrique"
+  },
+  {
+    "name": "Guyana",
+    "flag": "🇬🇾",
+    "hint": "Seul pays anglophone d'Amérique du Sud"
+  },
+  {
+    "name": "Haïti",
+    "flag": "🇭🇹",
+    "hint": "Première république noire indépendante"
+  },
+  {
+    "name": "Honduras",
+    "flag": "🇭🇳",
+    "hint": "Pays d'Amérique centrale aux Mayas"
+  },
+  {
+    "name": "Hongrie",
+    "flag": "🇭🇺",
+    "hint": "Pays du paprika et du Danube"
+  },
+  {
+    "name": "Îles Cook",
+    "flag": "🇨🇰",
+    "hint": "Archipel autonome du Pacifique"
+  },
+  {
+    "name": "Îles Marshall",
+    "flag": "🇲🇭",
+    "hint": "Atolls du Pacifique"
+  },
+  {
+    "name": "Îles Salomon",
+    "flag": "🇸🇧",
+    "hint": "Archipel mélanésien du Pacifique"
+  },
+  {
+    "name": "Inde",
+    "flag": "🇮🇳",
+    "hint": "Pays du Taj Mahal et des épices"
+  },
+  {
+    "name": "Indonésie",
+    "flag": "🇮🇩",
+    "hint": "Plus grand archipel du monde"
+  },
+  {
+    "name": "Irak",
+    "flag": "🇮🇶",
+    "hint": "Terre entre deux fleuves"
+  },
+  {
+    "name": "Iran",
+    "flag": "🇮🇷",
+    "hint": "Ancienne Perse"
+  },
+  {
+    "name": "Irlande",
+    "flag": "🇮🇪",
+    "hint": "Île d'émeraude et de Guinness"
+  },
+  {
+    "name": "Islande",
+    "flag": "🇮🇸",
+    "hint": "Terre de glace et de feu"
+  },
+  {
+    "name": "Israël",
+    "flag": "🇮🇱",
+    "hint": "Terre sainte du judaïsme"
+  },
+  {
+    "name": "Italie",
+    "flag": "🇮🇹",
+    "hint": "Pays de la pizza et de la Renaissance"
+  },
+  {
+    "name": "Jamaïque",
+    "flag": "🇯🇲",
+    "hint": "Île du reggae et de Bob Marley"
+  },
+  {
+    "name": "Japon",
+    "flag": "🇯🇵",
+    "hint": "Pays des samouraïs et des cerisiers en fleurs"
+  },
+  {
+    "name": "Jordanie",
+    "flag": "🇯🇴",
+    "hint": "Royaume du désert et de Pétra"
+  },
+  {
+    "name": "Kazakhstan",
+    "flag": "🇰🇿",
+    "hint": "Plus grand pays enclavé au monde"
+  },
+  {
+    "name": "Kenya",
+    "flag": "🇰🇪",
+    "hint": "Terre des safaris et du marathon"
+  },
+  {
+    "name": "Kirghizistan",
+    "flag": "🇰🇬",
+    "hint": "Pays montagneux d'Asie centrale"
+  },
+  {
+    "name": "Kiribati",
+    "flag": "🇰🇮",
+    "hint": "Archipel du Pacifique menacé par la montée des eaux"
+  },
+  {
+    "name": "Kosovo",
+    "flag": "🇽🇰",
+    "hint": "Jeune nation des Balkans"
+  },
+  {
+    "name": "Koweït",
+    "flag": "🇰🇼",
+    "hint": "Petit émirat riche en pétrole"
+  },
+  {
+    "name": "Laos",
+    "flag": "🇱🇦",
+    "hint": "Seul pays sans accès à la mer en Asie du Sud-Est"
+  },
+  {
+    "name": "Lesotho",
+    "flag": "🇱🇸",
+    "hint": "Royaume dans le ciel"
+  },
+  {
+    "name": "Lettonie",
+    "flag": "🇱🇻",
+    "hint": "Pays balte sur la Baltique"
+  },
+  {
+    "name": "Liban",
+    "flag": "🇱🇧",
+    "hint": "Pays du cèdre et des contrastes"
+  },
+  {
+    "name": "Liberia",
+    "flag": "🇱🇷",
+    "hint": "Pays fondé par des esclaves affranchis"
+  },
+  {
+    "name": "Libye",
+    "flag": "🇱🇾",
+    "hint": "Pays désertique riche en pétrole"
+  },
+  {
+    "name": "Liechtenstein",
+    "flag": "🇱🇮",
+    "hint": "Petite principauté alpine"
+  },
+  {
+    "name": "Lituanie",
+    "flag": "🇱🇹",
+    "hint": "Plus grand pays balte"
+  },
+  {
+    "name": "Luxembourg",
+    "flag": "🇱🇺",
+    "hint": "Grand-duché riche d'Europe"
+  },
+  {
+    "name": "Macédoine du Nord",
+    "flag": "🇲🇰",
+    "hint": "Pays des Balkans avec un nom controversé"
+  },
+  {
+    "name": "Madagascar",
+    "flag": "🇲🇬",
+    "hint": "Île des lémuriens et des baobabs"
+  },
+  {
+    "name": "Malaisie",
+    "flag": "🇲🇾",
+    "hint": "Pays des tours jumelles Petronas"
+  },
+  {
+    "name": "Malawi",
+    "flag": "🇲🇼",
+    "hint": "Pays du lac Malawi"
+  },
+  {
+    "name": "Maldives",
+    "flag": "🇲🇻",
+    "hint": "Archipel menacé par la montée des eaux"
+  },
+  {
+    "name": "Mali",
+    "flag": "🇲🇱",
+    "hint": "Pays du désert et de Tombouctou"
+  },
+  {
+    "name": "Malte",
+    "flag": "🇲🇹",
+    "hint": "Petite île méditerranéenne"
+  },
+  {
+    "name": "Maroc",
+    "flag": "🇲🇦",
+    "hint": "Pays des montagnes de l'Atlas"
+  },
+  {
+    "name": "Maurice",
+    "flag": "🇲🇺",
+    "hint": "Île paradisiaque de l'océan Indien"
+  },
+  {
+    "name": "Mauritanie",
+    "flag": "🇲🇷",
+    "hint": "Pays désertique d'Afrique de l'Ouest"
+  },
+  {
+    "name": "Mexique",
+    "flag": "🇲🇽",
+    "hint": "Terre des Mayas et des tacos"
+  },
+  {
+    "name": "Micronésie",
+    "flag": "🇫🇲",
+    "hint": "Archipel du Pacifique"
+  },
+  {
+    "name": "Moldavie",
+    "flag": "🇲🇩",
+    "hint": "Petit pays viticole d'Europe"
+  },
+  {
+    "name": "Monaco",
+    "flag": "🇲🇨",
+    "hint": "Petite principauté sur la Côte d'Azur"
+  },
+  {
+    "name": "Mongolie",
+    "flag": "🇲🇳",
+    "hint": "Pays des steppes et de Gengis Khan"
+  },
+  {
+    "name": "Monténégro",
+    "flag": "🇲🇪",
+    "hint": "Petit pays des Balkans sur l'Adriatique"
+  },
+  {
+    "name": "Mozambique",
+    "flag": "🇲🇿",
+    "hint": "Pays de l'océan Indien"
+  },
+  {
+    "name": "Namibie",
+    "flag": "🇳🇦",
+    "hint": "Pays des dunes du désert du Namib"
+  },
+  {
+    "name": "Nauru",
+    "flag": "🇳🇷",
+    "hint": "Plus petite république du monde"
+  },
+  {
+    "name": "Népal",
+    "flag": "🇳🇵",
+    "hint": "Pays de l'Everest et des sherpas"
+  },
+  {
+    "name": "Nicaragua",
+    "flag": "🇳🇮",
+    "hint": "Pays des lacs et des volcans"
+  },
+  {
+    "name": "Niger",
+    "flag": "🇳🇪",
+    "hint": "Pays sahélien du fleuve Niger"
+  },
+  {
+    "name": "Nigeria",
+    "flag": "🇳🇬",
+    "hint": "Géant africain le plus peuplé"
+  },
+  {
+    "name": "Norvège",
+    "flag": "🇳🇴",
+    "hint": "Terre des fjords et des aurores boréales"
+  },
+  {
+    "name": "Nouvelle-Zélande",
+    "flag": "🇳🇿",
+    "hint": "Pays des kiwis et des All Blacks"
+  },
+  {
+    "name": "Oman",
+    "flag": "🇴🇲",
+    "hint": "Sultanat du désert d'Arabie"
+  },
+  {
+    "name": "Ouganda",
+    "flag": "🇺🇬",
+    "hint": "Pays des gorilles de montagne"
+  },
+  {
+    "name": "Ouzbékistan",
+    "flag": "🇺🇿",
+    "hint": "Pays des villes de la Route de la Soie"
+  },
+  {
+    "name": "Pakistan",
+    "flag": "🇵🇰",
+    "hint": "Pays des cinq rivières"
+  },
+  {
+    "name": "Palaos",
+    "flag": "🇵🇼",
+    "hint": "Archipel du Pacifique aux requins"
+  },
+  {
+    "name": "Panama",
+    "flag": "🇵🇦",
+    "hint": "Pays du célèbre canal"
+  },
+  {
+    "name": "Papouasie-Nouvelle-Guinée",
+    "flag": "🇵🇬",
+    "hint": "Pays de la diversité linguistique"
+  },
+  {
+    "name": "Paraguay",
+    "flag": "🇵🇾",
+    "hint": "Pays enclavé d'Amérique du Sud"
+  },
+  {
+    "name": "Pays-Bas",
+    "flag": "🇳🇱",
+    "hint": "Terre des moulins et des tulipes"
+  },
+  {
+    "name": "Pérou",
+    "flag": "🇵🇪",
+    "hint": "Pays des Incas et du Machu Picchu"
+  },
+  {
+    "name": "Philippines",
+    "flag": "🇵🇭",
+    "hint": "Archipel aux 7 000 îles"
+  },
+  {
+    "name": "Pologne",
+    "flag": "🇵🇱",
+    "hint": "Pays de Copernic et de Chopin"
+  },
+  {
+    "name": "Portugal",
+    "flag": "🇵🇹",
+    "hint": "Pays des explorateurs et du fado"
+  },
+  {
+    "name": "Qatar",
+    "flag": "🇶🇦",
+    "hint": "Petit émirat riche en gaz"
+  },
+  {
+    "name": "Roumanie",
+    "flag": "🇷🇴",
+    "hint": "Pays des Carpates et de Dracula"
+  },
+  {
+    "name": "Royaume-Uni",
+    "flag": "🇬🇧",
+    "hint": "Île de la monarchie et du thé"
+  },
+  {
+    "name": "Russie",
+    "flag": "🇷🇺",
+    "hint": "Plus grand pays du monde"
+  },
+  {
+    "name": "Rwanda",
+    "flag": "🇷🇼",
+    "hint": "Pays des mille collines"
+  },
+  {
+    "name": "Saint-Christophe-et-Niévès",
+    "flag": "🇰🇳",
+    "hint": "Plus petit État des Amériques"
+  },
+  {
+    "name": "Saint-Marin",
+    "flag": "🇸🇲",
+    "hint": "Plus ancienne république du monde"
+  },
+  {
+    "name": "Saint-Vincent-et-les-Grenadines",
+    "flag": "🇻🇨",
+    "hint": "État des Caraïbes"
+  },
+  {
+    "name": "Sainte-Lucie",
+    "flag": "🇱🇨",
+    "hint": "Île des Caraïbes aux Pitons"
+  },
+  {
+    "name": "Salvador",
+    "flag": "🇸🇻",
+    "hint": "Petit pays d'Amérique centrale"
+  },
+  {
+    "name": "Samoa",
+    "flag": "🇼🇸",
+    "hint": "Îles du Pacifique où le soleil se lève en dernier"
+  },
+  {
+    "name": "Sao Tomé-et-Principe",
+    "flag": "🇸🇹",
+    "hint": "Petit archipel africain"
+  },
+  {
+    "name": "Sénégal",
+    "flag": "🇸🇳",
+    "hint": "Pays de la teranga"
+  },
+  {
+    "name": "Serbie",
+    "flag": "🇷🇸",
+    "hint": "Pays des Balkans sans accès à la mer"
+  },
+  {
+    "name": "Seychelles",
+    "flag": "🇸🇨",
+    "hint": "Archipel paradisiaque de l'océan Indien"
+  },
+  {
+    "name": "Sierra Leone",
+    "flag": "🇸🇱",
+    "hint": "Pays d'Afrique de l'Ouest"
+  },
+  {
+    "name": "Singapour",
+    "flag": "🇸🇬",
+    "hint": "Cité-État asiatique ultra-moderne"
+  },
+  {
+    "name": "Slovaquie",
+    "flag": "🇸🇰",
+    "hint": "Pays des Tatras"
+  },
+  {
+    "name": "Slovénie",
+    "flag": "🇸🇮",
+    "hint": "Petit pays alpin"
+  },
+  {
+    "name": "Somalie",
+    "flag": "🇸🇴",
+    "hint": "Pays de la Corne de l'Afrique"
+  },
+  {
+    "name": "Soudan",
+    "flag": "🇸🇩",
+    "hint": "Pays du Nil et des pyramides de Méroé"
+  },
+  {
+    "name": "Soudan du Sud",
+    "flag": "🇸🇸",
+    "hint": "Plus jeune pays du monde"
+  },
+  {
+    "name": "Sri Lanka",
+    "flag": "🇱🇰",
+    "hint": "Île en forme de larme"
+  },
+  {
+    "name": "Suède",
+    "flag": "🇸🇪",
+    "hint": "Pays des Vikings et d'IKEA"
+  },
+  {
+    "name": "Suisse",
+    "flag": "🇨🇭",
+    "hint": "Pays des banques et du chocolat"
+  },
+  {
+    "name": "Suriname",
+    "flag": "🇸🇷",
+    "hint": "Petit pays néerlandophone d'Amérique du Sud"
+  },
+  {
+    "name": "Syrie",
+    "flag": "🇸🇾",
+    "hint": "Ancien berceau de civilisations"
+  },
+  {
+    "name": "Tadjikistan",
+    "flag": "🇹🇯",
+    "hint": "Pays montagneux d'Asie centrale"
+  },
+  {
+    "name": "Tanzanie",
+    "flag": "🇹🇿",
+    "hint": "Pays du Kilimandjaro et du Serengeti"
+  },
+  {
+    "name": "Tchad",
+    "flag": "🇹🇩",
+    "hint": "Pays sahélien du lac Tchad"
+  },
+  {
+    "name": "République tchèque",
+    "flag": "🇨🇿",
+    "hint": "Pays de la Bohême et de la bière"
+  },
+  {
+    "name": "Thaïlande",
+    "flag": "🇹🇭",
+    "hint": "Pays du sourire et des temples"
+  },
+  {
+    "name": "Timor oriental",
+    "flag": "🇹🇱",
+    "hint": "Jeune nation d'Asie du Sud-Est"
+  },
+  {
+    "name": "Togo",
+    "flag": "🇹🇬",
+    "hint": "Petit pays d'Afrique de l'Ouest"
+  },
+  {
+    "name": "Tonga",
+    "flag": "🇹🇴",
+    "hint": "Royaume du Pacifique"
+  },
+  {
+    "name": "Trinité-et-Tobago",
+    "flag": "🇹🇹",
+    "hint": "État des Caraïbes riche en pétrole"
+  },
+  {
+    "name": "Tunisie",
+    "flag": "🇹🇳",
+    "hint": "Pays du jasmin et des ruines romaines"
+  },
+  {
+    "name": "Turkménistan",
+    "flag": "🇹🇲",
+    "hint": "Pays désertique d'Asie centrale"
+  },
+  {
+    "name": "Turquie",
+    "flag": "🇹🇷",
+    "hint": "Pays entre Europe et Asie"
+  },
+  {
+    "name": "Tuvalu",
+    "flag": "🇹🇻",
+    "hint": "Petit archipel menacé par la montée des eaux"
+  },
+  {
+    "name": "Ukraine",
+    "flag": "🇺🇦",
+    "hint": "Grenier à blé de l'Europe"
+  },
+  {
+    "name": "Uruguay",
+    "flag": "🇺🇾",
+    "hint": "Petit pays progressiste d'Amérique du Sud"
+  },
+  {
+    "name": "Vanuatu",
+    "flag": "🇻🇺",
+    "hint": "Archipel volcanique du Pacifique"
+  },
+  {
+    "name": "Vatican",
+    "flag": "🇻🇦",
+    "hint": "Plus petit État du monde"
+  },
+  {
+    "name": "Venezuela",
+    "flag": "🇻🇪",
+    "hint": "Pays des chutes de l'Angel"
+  },
+  {
+    "name": "Viêt Nam",
+    "flag": "🇻🇳",
+    "hint": "Pays en forme de dragon"
+  },
+  {
+    "name": "Yémen",
+    "flag": "🇾🇪",
+    "hint": "Pays de l'Arabie heureuse"
+  },
+  {
+    "name": "Zambie",
+    "flag": "🇿🇲",
+    "hint": "Pays des chutes Victoria"
+  },
+  {
+    "name": "Zimbabwe",
+    "flag": "🇿🇼",
+    "hint": "Pays des ruines du Grand Zimbabwe"
+  }
+]

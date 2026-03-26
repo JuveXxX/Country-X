@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Devine le Pays - Duel</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@1.14.0/dist/full.css" rel="stylesheet">
+  <link rel="icon" type="image/ico" href="img/file_00000000e82471fdb0e4c3667d05f902.ico">
+  <link rel="stylesheet" type="text/css" href="./style.css">
+</head>
+<body class="bg-gray-100 min-h-screen font-poppins" id="body">
+  <div class="container mx-auto p-4" id="boite">
+    <h1 class="text-3xl font-bold text-center mb-8">
+      Duel Devine le Pays
+
+    </h1>
+    
+    <!-- Phase de sélection -->
+    <div id="selection-phase" class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+
+
+      <!-- Sélection du niveau -->
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-semibold mb-4">Niveau</h2>
+        <select id="difficulty" class="select select-bordered w-full mb-4">
+          <option value="easy">Facile</option>
+          <option value="medium" selected>Moyen</option>
+          <option value="hard">Difficile</option>
+        </select>
+      </div>
+
+
+      <!-- Sélection du pays -->
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-semibold mb-4">Votre pays (à faire deviner)</h2>
+          <select id="human-country" class="select select-bordered w-full mb-4">
+            <!-- Options générées dynamiquement -->
+          </select>
+      </div>
+      
+      
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-semibold mb-4">Pays de l'ordinateur</h2>
+        <p id="computer-country-info" class="text-gray-600">L'ordinateur choisira son pays secrètement</p>
+      </div>
+    </div>
+
+    <!-- Phase de jeu -->
+    <div id="game-phase" class="hidden grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Joueur humain -->
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-semibold mb-2">À deviner:</h2>
+        <div id="human-target" class="flex flex-wrap gap-2 mb-6"></div>
+        
+        <div class="flex gap-2 mb-4">
+          <input id="human-letter" type="text" maxlength="1" placeholder="Lettre" 
+                 class="input input-bordered w-20 text-center">
+          <button id="human-submit-letter" class="btn btn-primary">Proposer</button>
+        </div>
+        
+        <div class="flex gap-2">
+          <input id="human-full-guess" type="text" placeholder="Deviner le mot complet" 
+                 class="input input-bordered flex-1">
+          <button id="human-submit-guess" class="btn btn-secondary">Valider</button>
+        </div>
+      </div>
+      
+      <!-- Ordinateur -->
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h2 class="text-xl font-semibold mb-2">À deviner:</h2>
+        <div id="computer-target" class="flex flex-wrap gap-2 mb-6"></div>
+        
+        <div class="text-center py-4">
+          <p id="computer-move" class="text-gray-600">En attente de votre tour...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Messages de résultat -->
+    <div id="result-message" class="hidden mt-8 text-center"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
